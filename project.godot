@@ -1,0 +1,15 @@
+[gd_project]
+
+config_version=5
+
+[application]
+
+config/name="Soldier: Mutant Hunter"
+config/description="Fight waves of mutants in a post-apocalyptic world"
+run/main_scene="res://scenes/main_menu.tscn"
+config/features=PackedStringArray("4.2", "GL_COMPATIBILITY")
+config/icon="res://icon.svg"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=1
